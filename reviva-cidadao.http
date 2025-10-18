@@ -1,0 +1,6 @@
+@reviva_cidadao_HostAddress = http://localhost:5296
+
+GET {{reviva_cidadao_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
